@@ -6,7 +6,7 @@ pipeline {
         stage('Clone Repository') {
             steps {
                 echo "Cloning GitHub repository..."
-                git 'https://github.com/your-username/jenkins-demo.git'
+                git 'https://github.com/Shakthi-lakshmanan-2006/jenkins-demo.git'
             }
         }
 
